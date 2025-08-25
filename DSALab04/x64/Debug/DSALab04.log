@@ -1,0 +1,17 @@
+﻿  main.cpp
+C:\Users\DELL\OneDrive\Documents\DSA\DSALab04\main.cpp(28,12): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\DELL\OneDrive\Documents\DSA\DSALab04\main.cpp(82,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\DELL\OneDrive\Documents\DSA\DSALab04\main.cpp(136,30): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\DELL\OneDrive\Documents\DSA\DSALab04\main.cpp(137,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\DELL\OneDrive\Documents\DSA\DSALab04\main.cpp(150,22): warning C4244: 'argument': conversion from 'double' to 'T', possible loss of data
+          with
+          [
+              T=char
+          ]
+C:\Users\DELL\OneDrive\Documents\DSA\DSALab04\main.cpp(174,29): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\DELL\OneDrive\Documents\DSA\DSALab04\main.cpp(188,22): warning C4244: 'argument': conversion from 'double' to 'T', possible loss of data
+          with
+          [
+              T=int
+          ]
+  DSALab04.vcxproj -> C:\Users\DELL\OneDrive\Documents\DSA\DSALab04\x64\Debug\DSALab04.exe

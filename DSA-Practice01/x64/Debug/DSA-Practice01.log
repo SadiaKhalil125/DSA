@@ -1,0 +1,3 @@
+﻿  Polynomial.cpp
+C:\Users\DELL\OneDrive\Documents\DSA\DSA-Practice01\Polynomial.cpp(200,40): warning C4244: '+=': conversion from 'double' to 'int', possible loss of data
+  DSA-Practice01.vcxproj -> C:\Users\DELL\OneDrive\Documents\DSA\DSA-Practice01\x64\Debug\DSA-Practice01.exe

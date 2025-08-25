@@ -1,0 +1,5 @@
+﻿  Task3.cpp
+C:\Users\DELL\OneDrive\Documents\DSA\DSALab-02\Task3.cpp(196,11): warning C4244: 'return': conversion from 'double' to 'int', possible loss of data
+C:\Users\DELL\OneDrive\Documents\DSA\DSALab-02\Task3.cpp(200,15): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\DELL\OneDrive\Documents\DSA\DSALab-02\Task3.cpp(204,14): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  DSALab-02.vcxproj -> C:\Users\DELL\OneDrive\Documents\DSA\DSALab-02\x64\Debug\DSALab-02.exe
